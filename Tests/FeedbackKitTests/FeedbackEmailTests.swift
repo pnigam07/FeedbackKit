@@ -84,17 +84,29 @@ final class LocalizationTests: XCTestCase {
         return Set(dict.keys)
     }
 
-    func testHindiHasEveryEnglishKey() throws {
+    func testEveryLanguageHasEveryEnglishKey() throws {
         let english = try keys(for: "en")
-        let hindi = try keys(for: "hi")
         XCTAssertFalse(english.isEmpty)
-        XCTAssertEqual(english.subtracting(hindi), [], "missing Hindi strings")
-        XCTAssertEqual(hindi.subtracting(english), [], "Hindi strings with no English key")
+        for language in L10n.supportedLanguages where language != "en" {
+            let other = try keys(for: language)
+            XCTAssertEqual(english.subtracting(other), [], "missing \(language) strings")
+            XCTAssertEqual(other.subtracting(english), [], "\(language) strings with no English key")
+        }
+    }
+
+    func testEveryShippedLanguageIsListed() throws {
+        let resources = try XCTUnwrap(Bundle.module.resourcePath)
+        let folders = try FileManager.default.contentsOfDirectory(atPath: resources)
+            .filter { $0.hasSuffix(".lproj") && $0 != "Base.lproj" }
+            .map { String($0.dropLast(".lproj".count)) }
+        XCTAssertEqual(Set(folders), Set(L10n.supportedLanguages),
+                       "add new languages to L10n.supportedLanguages so the tests check them")
     }
 
     func testLanguageOverrideReturnsHindi() {
         XCTAssertEqual(L10n.string("row.sendFeedback", language: "en"), "Send feedback")
         XCTAssertEqual(L10n.string("row.sendFeedback", language: "hi"), "सुझाव भेजें")
+        XCTAssertEqual(L10n.string("row.sendFeedback", language: "es"), "Enviar comentarios")
         XCTAssertEqual(L10n.format("card.title", language: "en", "Trivani"), "How's Trivani working for you?")
     }
 

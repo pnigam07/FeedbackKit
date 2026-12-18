@@ -19,5 +19,5 @@ enum L10n {
     }
 
     /// The languages FeedbackKit ships text for.
-    static let supportedLanguages = ["en", "hi"]
+    static let supportedLanguages = ["en", "hi", "es"]
 }
