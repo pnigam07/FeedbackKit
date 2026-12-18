@@ -11,8 +11,9 @@ struct DemoApp: App {
             supportEmail: "feedback@example.com",
             appStoreID: "1234567890",
             extraDeviceDetails: { ["Dark mode: system"] },
-            // Turn this on to see the card and the rating sheet straight away.
-            debugForceEligible: false
+            // Turn this on (or launch with -FeedbackKitForceEligible) to see the card
+            // and the rating sheet straight away.
+            debugForceEligible: ProcessInfo.processInfo.arguments.contains("-FeedbackKitForceEligible")
         ))
     }
 
