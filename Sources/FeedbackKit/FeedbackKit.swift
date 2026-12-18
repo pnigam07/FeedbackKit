@@ -36,8 +36,10 @@ public final class FeedbackKit: ObservableObject {
     // MARK: Static API
 
     /// Sets up FeedbackKit. Call once at launch, before logging events.
-    /// - Parameter store: where to keep the counters. Defaults to UserDefaults
-    ///   under ``FeedbackConfig/storageKey``.
+    /// - Parameters:
+    ///   - config: your app's settings.
+    ///   - store: where to keep the counters. Defaults to UserDefaults
+    ///     under ``FeedbackConfig/storageKey``.
     public static func configure(_ config: FeedbackConfig, store: FeedbackStore? = nil) {
         shared.configure(config, store: store)
     }

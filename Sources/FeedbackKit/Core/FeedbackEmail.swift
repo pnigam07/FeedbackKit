@@ -74,8 +74,11 @@ public struct FeedbackEmail: Equatable, Sendable {
     public var body: String
 
     /// - Parameters:
+    ///   - config: supplies the recipient and the app name for the subject.
+    ///   - topic: the topic the user picked, if any.
     ///   - detailLines: the lines from ``detailLines(config:)``; pass `[]` when the
     ///     user turned "Include app and device details" off.
+    ///   - detailsHeading: the heading above the details, in the user's language.
     public init(config: FeedbackConfig, topic: FeedbackTopic?, detailLines: [String], detailsHeading: String) {
         recipient = config.supportEmail
         let topicPart = topic.map { ": \($0.subjectName)" } ?? ""

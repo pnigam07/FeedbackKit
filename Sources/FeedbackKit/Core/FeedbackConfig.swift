@@ -2,7 +2,7 @@ import Foundation
 
 /// Everything FeedbackKit needs to know about your app.
 ///
-/// Create one at launch and pass it to ``FeedbackKit/configure(_:)``:
+/// Create one at launch and pass it to ``FeedbackKit/configure(_:store:)-type.method``:
 ///
 /// ```swift
 /// FeedbackKit.configure(FeedbackConfig(
