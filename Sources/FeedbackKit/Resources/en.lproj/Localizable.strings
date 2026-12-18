@@ -1,0 +1,36 @@
+/* Settings rows */
+"row.sendFeedback" = "Send feedback";
+"row.rateApp" = "Rate %@";
+"row.footer" = "We read every message. Nothing from inside the app is sent unless you add it yourself.";
+
+/* Feedback sheet */
+"sheet.title" = "Send feedback";
+"sheet.topicPrompt" = "What's it about?";
+"topic.idea" = "Idea";
+"topic.problem" = "Something's not working";
+"topic.question" = "Question";
+"topic.other" = "Other";
+"sheet.includeDetails" = "Include app and device details";
+"sheet.detailsFooter" = "These lines go in the email as plain text. You can delete any of them before you send.";
+"sheet.openEmail" = "Open email";
+"sheet.cancel" = "Cancel";
+"sheet.thanks" = "Thanks, we read every message";
+"sheet.done" = "Done";
+"email.detailsHeading" = "App and device details";
+
+/* No mail app */
+"noMail.message" = "No email app is set up. Write to us at %@";
+"noMail.copy" = "Copy address";
+"noMail.copied" = "Copied";
+
+/* How's it going card */
+"card.title" = "How's %@ working for you?";
+"card.rate" = "Rate on the store";
+"card.tellUs" = "Tell us";
+"card.close" = "Close";
+
+/* Unhappy moments */
+"report.button" = "Report this";
+
+/* Settings section */
+"section.title" = "Help and feedback";

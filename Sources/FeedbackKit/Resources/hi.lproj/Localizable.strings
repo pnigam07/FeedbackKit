@@ -1,0 +1,36 @@
+/* Settings rows */
+"row.sendFeedback" = "सुझाव भेजें";
+"row.rateApp" = "%@ को रेट करें";
+"row.footer" = "हम हर संदेश पढ़ते हैं। ऐप के अंदर का कुछ भी तब तक नहीं भेजा जाता, जब तक आप खुद न जोड़ें।";
+
+/* Feedback sheet */
+"sheet.title" = "सुझाव भेजें";
+"sheet.topicPrompt" = "यह किस बारे में है?";
+"topic.idea" = "सुझाव";
+"topic.problem" = "कुछ ठीक से काम नहीं कर रहा";
+"topic.question" = "सवाल";
+"topic.other" = "अन्य";
+"sheet.includeDetails" = "ऐप और डिवाइस की जानकारी जोड़ें";
+"sheet.detailsFooter" = "ये पंक्तियाँ ईमेल में सादे टेक्स्ट में जाएँगी। भेजने से पहले आप इनमें से कोई भी हटा सकते हैं।";
+"sheet.openEmail" = "ईमेल खोलें";
+"sheet.cancel" = "रद्द करें";
+"sheet.thanks" = "धन्यवाद, हम हर संदेश पढ़ते हैं";
+"sheet.done" = "हो गया";
+"email.detailsHeading" = "ऐप और डिवाइस की जानकारी";
+
+/* No mail app */
+"noMail.message" = "कोई ईमेल ऐप सेट नहीं है। हमें %@ पर लिखें";
+"noMail.copy" = "पता कॉपी करें";
+"noMail.copied" = "कॉपी हो गया";
+
+/* How's it going card */
+"card.title" = "%@ आपके लिए कैसा चल रहा है?";
+"card.rate" = "स्टोर पर रेट करें";
+"card.tellUs" = "हमें बताएँ";
+"card.close" = "बंद करें";
+
+/* Unhappy moments */
+"report.button" = "यह समस्या बताएँ";
+
+/* Settings section */
+"section.title" = "मदद और सुझाव";
